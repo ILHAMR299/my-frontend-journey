@@ -1,0 +1,30 @@
+<!-- Belajar event listenr JS -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BelajarFUndamental</title>
+</head>
+<body>
+    <input type ="text" id="myInput">
+    <button id ="myButton">Klik disini</button>
+    <p id="displayArea"></p>
+</body>
+</html>
+
+<script>
+    const input = document.getElementById("myInput");
+    const button = document.getElementById("myButton");
+    const display = document.getElementById("displayArea");
+
+    button.addEventListener ("click", function (){
+        const text = input.value;
+
+        display.textContent = text
+        
+    });
+
+</script>
